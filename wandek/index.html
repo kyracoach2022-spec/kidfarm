@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>เกมวันเด็ก ZANA</title>
+<meta name="description" content="เกมจับคู่ของเล่นวันเด็กจาก ZANA เล่นครบ 3 ด่าน แล้วให้คุณแม่ทัก LINE รับรางวัล">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="ZANA">
+<meta property="og:title" content="ภารกิจกล่องของเล่น · เกมวันเด็ก ZANA">
+<meta property="og:description" content="ช่วยช้างน้อยจับคู่ของเล่นให้ครบ 3 ด่าน เล่นฟรี ไม่ต้องกรอกข้อมูล แล้วให้คุณแม่ทัก LINE รับรางวัลวันเด็ก">
+<meta property="og:url" content="https://zanajapantrips.netlify.app/">
+<meta property="og:image" content="https://zanajapantrips.netlify.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ช้างน้อยถือลูกโป่งหน้าซุ้มเกมวันเด็ก ZANA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23ffd23f'/%3E%3Cpath d='M50 18l9 20 22 3-16 15 4 22-19-11-19 11 4-22-16-15 22-3z' fill='%23ff6fa3'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#17345c;--sky:#62c9f3;--pink:#ff6fa3;--sun:#ffd23f;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:500 16px/1.5 Mali,"Noto Sans Thai",Thonburi,sans-serif;overflow-x:clip}
+button{font:700 18px/1.2 Mali,"Noto Sans Thai",Thonburi,sans-serif;color:var(--ink);border:0;cursor:pointer;min-height:48px;border-radius:16px;padding:12px 20px}
+button:focus-visible{outline:4px solid #17345c;outline-offset:3px}
+h1,h2,p{margin:0}[hidden]{display:none!important}
+.go{background:var(--sun);box-shadow:0 5px 0 #d99a00}.go:active{transform:translateY(4px);box-shadow:0 1px 0 #d99a00}
+.soft{background:#dff4ff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+main{min-height:100%;max-width:600px;margin:auto;padding:14px 16px 24px;display:flex;flex-direction:column;gap:12px}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1{font-size:clamp(25px,7vw,36px);line-height:1.1;font-weight:700}
+#snd{background:#fff;padding:0;width:48px;flex:none;display:grid;place-items:center}
+.stall{margin-block:auto;filter:none}
+.awning{display:block;width:100%;height:auto;position:relative;z-index:1;margin-bottom:-16px}
+.box{background:#fff8ec;border:6px solid #e2874a;border-top:0;border-radius:0 0 22px 22px;margin-inline:14px;padding:28px 14px 16px;box-shadow:0 10px 0 #b9622d}
+</style>
+<svg id="scene" viewBox="0 0 600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#45b5ea"/><stop offset="1" stop-color="#c9f0ff"/></linearGradient></defs>
+<path fill="url(#g)" d="M0 0h600v900H0z"/><circle cx="500" cy="110" r="52" fill="#ffd23f"/>
+<g fill="#fff" opacity=".9"><path d="M40 170q8-34 42-28 18-34 52-12 34-6 34 26 24 2 20 24H44q-14-2-4-10z"/><path d="M400 250q6-26 32-22 16-26 42-8 28-4 28 20 18 2 14 18H404q-12-2-4-8z"/></g>
+<g stroke="#ff8fb8" stroke-width="7" fill="none"><circle cx="130" cy="600" r="112"/><path d="M18 600h224M130 488v224M51 521l158 158M209 521L51 679"/><path stroke="#e85f92" d="M130 600L70 790M130 600l60 190"/></g>
+<g fill="#ffd23f" stroke="#fff" stroke-width="4"><circle cx="18" cy="600" r="17"/><circle cx="242" cy="600" r="17"/><circle cx="130" cy="488" r="17"/><circle cx="130" cy="712" r="17"/><circle cx="51" cy="521" r="17"/><circle cx="209" cy="679" r="17"/><circle cx="209" cy="521" r="17"/><circle cx="51" cy="679" r="17"/></g>
+<path fill="#8ed889" d="M0 750q150-70 320-10t280-30v190H0z"/>
+<path fill="#fff" d="M400 780l80-110 80 110v60H400z"/><path fill="#ff6fa3" d="M400 780l80-110-40 110v60h-40zM480 670l0 170h40v-60zM560 780v60h-0z"/>
+<path fill="#54bd66" d="M0 820q170-50 330-12t270-22v114H0z"/>
+</svg>
+
+<main>
+<header><h1>ภารกิจกล่องของเล่น</h1>
+<button id="snd" aria-label="ปิดเสียง" aria-pressed="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#17345c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path fill="#17345c" d="M4 9v6h4l5 4V5L8 9z"/><path id="on" d="M17 9q2 3 0 6M20 6q4 6 0 12"/><path id="off" hidden d="M17 9l5 6M22 9l-5 6"/></svg></button></header>
+
+<section class="stall">
+<svg class="awning" viewBox="0 0 560 84" aria-hidden="true" id="awn"></svg>
+<div class="box">
+
+<style>
+.scr{text-align:center;display:grid;gap:12px;justify-items:center}
+.scr h2{font-size:clamp(23px,6vw,30px);line-height:1.25}
+.scr button{width:100%;max-width:340px}
+.hero{width:min(58%,220px);height:auto}
+.small{font-size:14px}
+</style>
+<div class="scr" id="start">
+<svg class="hero" viewBox="0 0 200 180" role="img" aria-label="ช้างน้อยถือลูกโป่ง"><use href="#ele"/></svg>
+<h2>ช่วยช้างน้อยหาของเล่นที่เหมือนกัน</h2>
+<p>จับคู่ให้ครบ 3 ด่าน แล้วให้คุณแม่รับรางวัลวันเด็ก</p>
+<button class="go" id="play">เริ่มเล่น</button>
+<p class="small">วันเด็ก เสาร์ 9 มกราคม 2570 · ไม่ต้องกรอกชื่อหรือข้อมูลใดๆ</p>
+</div>
+
+<style>
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font-weight:700}
+#peek{min-height:44px;padding:8px 14px;font-size:16px}#peek:disabled{opacity:.45;cursor:default}
+#grid{display:grid;gap:9px;grid-template-columns:repeat(var(--c),minmax(0,1fr));max-width:460px;margin:auto}
+.card{padding:0;background:none;aspect-ratio:3/4;perspective:600px;min-height:0;border-radius:14px}
+.card i{display:block;font-style:normal;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .32s}
+.card.up i{transform:rotateY(180deg)}
+.card b{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;align-content:center;overflow:hidden}
+.back{background:#ff6fa3;border:4px solid #fff;box-shadow:0 4px 0 #c9477a}
+.back svg{width:62%}
+.face{background:#fff;border:4px solid #62c9f3;transform:rotateY(180deg);font-size:clamp(13px,3.5vw,16px);line-height:1.2}
+.face svg{width:80%;height:auto}
+.ok .face{border-color:#ffc21a;background:#fff6cf}
+.ok i{animation:pop .4s}
+@keyframes pop{50%{transform:rotateY(180deg) scale(1.1)}}
+#say{text-align:center;margin-top:12px;min-height:24px;font-weight:600}
+</style>
+<div id="game" hidden>
+<div class="bar"><span id="lv"></span><span id="mv"></span><button class="soft" id="peek">แอบดู 1 ครั้ง</button></div>
+<div id="grid"></div><p id="say" aria-live="polite"></p>
+</div>
+
+<div class="scr" id="clear" hidden>
+<svg class="hero" viewBox="0 0 200 180" aria-hidden="true"><use href="#ele"/></svg>
+<h2 id="ct"></h2><p id="cs"></p><button class="go" id="next">ไปด่านต่อไป</button>
+</div>
+
+<style>
+.ticket{width:100%;background:#ffd23f;border-radius:16px;padding:14px;position:relative}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:#fff8ec}
+.ticket::before{left:-11px}.ticket::after{right:-11px}
+.ticket strong{display:block;font-size:30px;line-height:1.3;overflow-wrap:anywhere}
+.btn{display:block;width:100%;max-width:340px;min-height:48px;border-radius:16px;padding:12px 20px;font:700 18px/1.2 Mali,"Noto Sans Thai",Thonburi,sans-serif;color:var(--ink);text-decoration:none}
+.btn:focus-visible{outline:4px solid #17345c;outline-offset:3px}
+#line[aria-disabled=true]{display:none}
+#terms{white-space:pre-line}
+</style>
+<div class="scr" id="end" hidden>
+<h2>เก่งมาก! เก็บของเล่นครบแล้ว</h2><p id="es"></p>
+<div class="ticket"><span>ส่งเครื่องให้คุณแม่รับรางวัล</span><strong id="code"></strong><span class="small" id="prize"></span></div>
+<p class="small" id="terms"></p>
+<a class="go btn" id="line" href="#" target="_blank" rel="noopener">ทัก LINE รับรางวัล</a>
+<button class="soft" id="copy">คัดลอกข้อความ</button>
+<p class="small" id="msg" aria-live="polite"></p>
+<p class="small">น้ำหอม ZANA Kid Perfume ใช้กับเด็ก 2 ขวบขึ้นไป</p>
+<button class="soft" id="again">เล่นอีกครั้ง</button>
+</div>
+</div></section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="ele">
+<path d="M158 62q8 34-14 58" fill="none" stroke="#17345c" stroke-width="2"/><ellipse cx="158" cy="34" rx="24" ry="29" fill="#ff6fa3"/><path d="M147 24q3-10 11-11" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<ellipse cx="90" cy="170" rx="60" ry="8" fill="#e8cfa9"/>
+<path d="M50 118h80v46q0 6-8 6h-14q-6 0-6-6v-8H78v8q0 6-6 6H58q-8 0-8-6z" fill="#7fb4e6"/>
+<path d="M126 120l20-4q8 6 0 13l-22 7z" fill="#7fb4e6"/>
+<ellipse cx="38" cy="78" rx="30" ry="36" fill="#6a9fd4"/><ellipse cx="40" cy="80" rx="18" ry="24" fill="#ffb3cf"/>
+<ellipse cx="136" cy="80" rx="24" ry="34" fill="#6a9fd4"/><ellipse cx="135" cy="82" rx="14" ry="22" fill="#ffb3cf"/>
+<circle cx="88" cy="80" r="46" fill="#8fc2f0"/>
+<path d="M88 88q-2 26 2 34 6 12 20 6" fill="none" stroke="#6a9fd4" stroke-width="17" stroke-linecap="round"/>
+<circle cx="70" cy="74" r="6" fill="#17345c"/><circle cx="106" cy="74" r="6" fill="#17345c"/><circle cx="72" cy="72" r="2" fill="#fff"/><circle cx="108" cy="72" r="2" fill="#fff"/>
+<circle cx="58" cy="90" r="7" fill="#ff9dc0"/><circle cx="118" cy="90" r="7" fill="#ff9dc0"/>
+<path d="M66 40l22-30 22 30q-22 9-44 0z" fill="#ffd23f"/><circle cx="88" cy="10" r="7" fill="#ff6fa3"/>
+</g></defs></svg>
+
+<script>
+{
+// ===== เจ้าของเติมก่อนใช้จริง (ช่องไหนว่าง หน้าจบจะขึ้น "เวอร์ชันทดลอง") =====
+const CONFIG = {
+  lineOaId: '',     // LINE OA ID รวม @ เช่น '@zana' (ใช้เปิดแชตพร้อมข้อความ)
+  code: 'WANDEK-TEST', // Phase 2 จะออกโค้ดไม่ซ้ำจากฐานข้อมูลแทน
+  prize: '',        // รางวัล เช่น 'ส่วนลด ... บาท'
+  terms: '',        // เงื่อนไข เช่น ขั้นต่ำการซื้อ และสินค้าที่ร่วมรายการ
+  expires: ''       // วันหมดเขต เวลาไทย เช่น '31 มกราคม 2570 เวลา 23:59 น.'
+};
+// =========================================================================
+const LIVE = Boolean(CONFIG.lineOaId && CONFIG.prize && CONFIG.terms && CONFIG.expires);
+const $ = id => document.getElementById(id);
+const bottle = (a, b) => `<path d="M43 14h22v14H43zM30 16h14v7H30z" fill="#fff" stroke="#17345c" stroke-width="3"/><rect x="26" y="30" width="50" height="60" rx="14" fill="${a}"/><path d="M62 30q14 0 14 14v32q0 14-14 14z" fill="${b}"/><path d="M51 70q-15-10-11-18 6-7 11 1 5-8 11-1 4 8-11 18z" fill="#fff"/>`;
+const ITEMS = [
+ ['น้ำหอมสีฟ้า', bottle('#6fcdf5','#3faee0')],
+ ['ตุ๊กตาหมี', `<circle cx="27" cy="26" r="13" fill="#b9753f"/><circle cx="73" cy="26" r="13" fill="#b9753f"/><circle cx="50" cy="48" r="34" fill="#d79358"/><ellipse cx="50" cy="60" rx="16" ry="12" fill="#ffe6c7"/><circle cx="37" cy="44" r="4" fill="#17345c"/><circle cx="63" cy="44" r="4" fill="#17345c"/><ellipse cx="50" cy="55" rx="5" ry="4" fill="#17345c"/><path d="M50 84l-20-7v18zM50 84l20-7v18z" fill="#ff6fa3"/>`],
+ ['เป็ดน้อย', `<path d="M14 58q18 8 28-4h34q14 0 12 14-4 22-36 22-34 0-38-32z" fill="#ffd23f"/><circle cx="66" cy="36" r="22" fill="#ffdf66"/><path d="M84 34l14 6-14 7z" fill="#ff8a3c"/><circle cx="72" cy="31" r="4" fill="#17345c"/><path d="M36 66q14 14 28 0" fill="none" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/>`],
+ ['น้ำหอมสีชมพู', bottle('#ff9fc3','#f0709f')],
+ ['ว่าว', `<path d="M50 6l30 34-30 38-30-38z" fill="#ff6fa3"/><path d="M50 6l30 34H50zM50 78L20 40h30z" fill="#ffd23f"/><path d="M50 78q-14 8 0 13t4 8" fill="none" stroke="#17345c" stroke-width="3"/><path d="M42 84l-10-4v10z" fill="#62c9f3"/>`],
+ ['รถไฟ', `<rect x="14" y="40" width="46" height="32" rx="5" fill="#62c9f3"/><rect x="56" y="20" width="30" height="52" rx="5" fill="#ff6fa3"/><rect x="63" y="28" width="16" height="16" rx="3" fill="#fff"/><path d="M22 22h16l-3 18H25z" fill="#ffd23f"/><g fill="#17345c"><circle cx="28" cy="78" r="11"/><circle cx="52" cy="78" r="11"/><circle cx="76" cy="78" r="11"/></g><g fill="#fff"><circle cx="28" cy="78" r="4"/><circle cx="52" cy="78" r="4"/><circle cx="76" cy="78" r="4"/></g>`]
+];
+const LEVELS = [{n:3,c:3},{n:4,c:4},{n:6,c:4}];
+let s = {scr:'start',lv:0,deck:[],ok:[],moves:0,total:0,peeked:false}, open = [], lock = false, mute = false, ac, run = 0;
+
+$('awn').innerHTML = Array.from({length:8},(_,i)=>`<path d="M${i*70} 0h70v52a35 30 0 0 1-70 0z" fill="${i%2?'#fff':'#ff6fa3'}"/>`).join('')+'<path d="M0 0h560v12H0z" fill="#e85f92"/>';
+
+const tone = (...f) => { if (mute) return; try {
+  ac ??= new AudioContext(); ac.resume();
+  f.forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;o.type='triangle';o.frequency.value=h;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.22);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.24)});
+} catch {} };
+const show = k => { s.scr = k; ['start','game','clear','end'].forEach(i => $(i).hidden = i !== k); };
+const cards = () => [...$('grid').children];
+const label = (el,i,up) => el.setAttribute('aria-label', up ? ITEMS[s.deck[i]][0] : `การ์ดใบที่ ${i+1}`);
+const flip = (i,up) => { const el = cards()[i]; el.classList.toggle('up',up); label(el,i,up); };
+const stat = () => { $('lv').textContent = `ด่าน ${s.lv+1}/3`; $('mv').textContent = `เปิด ${s.moves} ครั้ง`; $('peek').disabled = s.peeked || lock; };
+const reveal = ms => { const r = run; lock = true; stat(); s.deck.forEach((_,i)=>flip(i,true));
+  setTimeout(()=>{ if (r!==run) return; s.deck.forEach((_,i)=>{ if(!s.ok.includes(i)) flip(i,false) }); lock=false; stat(); $('say').textContent='แตะการ์ดหาคู่ที่เหมือนกัน'; }, ms); };
+const draw = () => {
+  $('grid').style.setProperty('--c', LEVELS[s.lv].c);
+  $('grid').innerHTML = s.deck.map((d,i)=>`<button class="card${s.ok.includes(i)?' up ok':''}" data-i="${i}"><i><b class="back"><svg viewBox="0 0 100 100"><path fill="#ffd23f" d="M50 8l13 27 30 4-22 21 5 30-26-14-26 14 5-30L7 39l30-4z"/></svg></b><b class="face"><svg viewBox="0 0 100 100">${ITEMS[d][1]}</svg><span>${ITEMS[d][0].replace("น้ำหอม","น้ำหอม<br>")}</span></b></i></button>`).join('');
+  cards().forEach((el,i)=>label(el,i,s.ok.includes(i))); stat();
+};
+const begin = lv => {
+  run++; open = [];
+  const d = [...Array(LEVELS[lv].n).keys()].flatMap(x=>[x,x]);
+  for (let i=d.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[d[i],d[j]]=[d[j],d[i]]}
+  Object.assign(s,{lv,deck:d,ok:[],moves:0,peeked:false});
+  show('game'); draw(); $('say').textContent='จำให้ดีนะ...'; reveal(1600+lv*500);
+};
+const texts = () => {
+  $('ct').textContent = `ผ่านด่าน ${s.lv+1} แล้ว!`; $('cs').textContent = `จับคู่ครบใน ${s.moves} ครั้ง`;
+  $('es').textContent = `ผ่าน 3 ด่าน เปิดการ์ดรวม ${s.total} ครั้ง`; $('code').textContent = CONFIG.code;
+  $('prize').textContent = LIVE ? CONFIG.prize : 'เวอร์ชันทดลอง · โค้ดนี้ยังใช้แลกรางวัลจริงไม่ได้';
+  $('terms').textContent = LIVE ? `${CONFIG.terms}\nหมดเขต ${CONFIG.expires}` : '';
+  // Opens the OA chat with the message typed in (LINE URL scheme: /R/oaMessage/{LINE ID}/?{text}).
+  const link = $('line');
+  if (CONFIG.lineOaId) { link.href = `https://line.me/R/oaMessage/${encodeURIComponent(CONFIG.lineOaId)}/?${encodeURIComponent(lineText())}`; link.removeAttribute('aria-disabled'); }
+  else { link.removeAttribute('href'); link.setAttribute('aria-disabled', 'true'); }
+};
+const lineText = () => `เล่นเกมวันเด็กครบ 3 ด่านแล้ว ขอรับรางวัล โค้ด ${CONFIG.code}`;
+$('grid').onclick = e => {
+  const el = e.target.closest('.card'); if (!el || lock) return;
+  const i = +el.dataset.i; if (s.ok.includes(i) || open.includes(i)) return;
+  flip(i,true); open.push(i); tone(520);
+  if (open.length < 2) return;
+  const [a,b] = open, r = run; open = []; s.moves++; s.total++; lock = true; stat();
+  if (s.deck[a]===s.deck[b]) {
+    s.ok.push(a,b); $('say').textContent = `เจอคู่${ITEMS[s.deck[a]][0]}แล้ว!`; tone(660,880);
+    setTimeout(()=>{ if(r!==run) return; [a,b].forEach(x=>cards()[x].classList.add('ok')); lock=false; stat();
+      if (s.ok.length===s.deck.length) { lock=true; setTimeout(()=>{ if(r!==run) return; lock=false; texts(); tone(523,659,784,1047); show(s.lv<2?'clear':'end'); $(s.lv<2?'next':(CONFIG.lineOaId?'line':'copy')).focus({preventScroll:true}); },700); }
+    },330);
+  } else { $('say').textContent='ยังไม่ใช่ ลองอีกที';
+    setTimeout(()=>{ if(r!==run) return; flip(a,false); flip(b,false); lock=false; stat(); },850); }
+};
+$('play').onclick = () => { s.total=0; tone(523,784); begin(0); };
+$('next').onclick = () => begin(s.lv+1);
+$('again').onclick = () => { s.total=0; $('msg').textContent=''; begin(0); };
+$('peek').onclick = () => { if (lock||s.peeked) return; s.peeked=true; open=[]; $('say').textContent='รีบจำเลย!'; reveal(1300); };
+$('snd').onclick = () => { mute=!mute; $('snd').setAttribute('aria-pressed',mute); $('snd').setAttribute('aria-label',mute?'เปิดเสียง':'ปิดเสียง'); $('on').toggleAttribute('hidden',mute); $('off').toggleAttribute('hidden',!mute); };
+// Fallback when the LINE app can't open: copy the message so it can be pasted into the chat.
+$('copy').onclick = async () => {
+  const t = lineText();
+  let ok = true; try { await navigator.clipboard.writeText(t); } catch { ok = false; }
+  $('msg').textContent = (ok ? 'คัดลอกแล้ว: ' : 'ก๊อปข้อความนี้: ') + t + (CONFIG.lineOaId ? '' : ' (เวอร์ชันทดลอง ยังไม่ได้ต่อ LINE OA)');
+};
+}
+</script>
+</body>
+</html>
